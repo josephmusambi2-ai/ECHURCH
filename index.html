@@ -3977,7 +3977,6 @@
             const fail = (msg) => { err.textContent = msg; err.classList.remove('hidden'); };
             err.classList.add('hidden');
             if (!email || !password) { fail('Enter the admin email and password.'); return; }
-            if (email !== ADMIN_EMAIL) { fail('This email is not an admin.'); return; }
             btn.disabled = true; btn.textContent = 'Signing in...';
             try {
                 const c = await getAdminAuthClient();
